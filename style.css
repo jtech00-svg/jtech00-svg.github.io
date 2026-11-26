@@ -139,26 +139,17 @@ h1, h2, h3 { line-height: 1.35; margin: 0; }
 .info dd { margin: 0; font-size: 16px; font-weight: 600; }
 .info a { color: var(--ink); }
 
-.form { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 30px; display: grid; gap: 14px; }
-.form h3 { font-size: 20px; }
-.form label { display: grid; gap: 6px; font-size: 15px; font-weight: 700; }
-.form em { color: #c0392b; font-style: normal; }
-.form input[type="text"], .form textarea {
-  font: inherit; font-weight: 400; font-size: 15px; color: var(--ink); background: #fff;
-  border: 1px solid #c8d0dc; border-radius: 8px; padding: 10px 12px; width: 100%;
+.contact-cards { display: grid; gap: 18px; }
+.c-card {
+  display: grid; grid-template-columns: 56px 1fr; grid-template-rows: auto auto auto; column-gap: 18px;
+  background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 26px 28px;
+  color: var(--ink); text-decoration: none; transition: box-shadow .2s, transform .2s, border-color .2s;
 }
-.form input:focus, .form textarea:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
-.form textarea { resize: vertical; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.privacy { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-size: 13.5px; color: #444c5c; }
-.privacy-title { margin: 0 0 4px; font-weight: 700; color: var(--ink); }
-.privacy ul { margin: 0; padding-left: 18px; }
-.form .agree { display: flex; align-items: center; gap: 8px; font-weight: 400; }
-.form .agree input { width: 18px; height: 18px; }
-.form .btn { justify-self: start; }
-.form-msg { margin: 0; font-size: 15px; min-height: 1.5em; }
-.form-msg.ok { color: #1e7b45; }
-.form-msg.err { color: #c0392b; }
+.c-card:hover { box-shadow: 0 14px 34px rgba(16, 32, 64, .12); transform: translateY(-2px); border-color: #c9d8ee; }
+.c-card .pi { grid-row: 1 / 4; width: 52px; height: 52px; align-self: center; }
+.c-label { font-size: 14px; color: var(--muted); font-weight: 700; }
+.c-card strong { font-size: clamp(20px, 2.2vw, 26px); font-weight: 800; letter-spacing: -.3px; line-height: 1.3; word-break: break-all; }
+.c-go { font-size: 15px; color: var(--blue); font-weight: 700; margin-top: 6px; }
 
 /* 바닥글 */
 .site-footer { background: #1c2027; color: #9aa3b2; font-size: 14px; }
